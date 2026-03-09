@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ================= VIDEO DE FUNDO ================= -->
+    <video autoplay muted loop id="bg-video">
+        <source src="video/video001.mp4" type="video/mp4">
+        Seu navegador não suporta vídeo em HTML5.
+    </video>
+
+    <!-- ================= CONTAINER PRINCIPAL ================= -->
+    <main class="login-container">
+
+        <header class="login-header">
+            <h2>Bem-vindo</h2>
+            <p>Faça login para continuar</p>
+        </header>
+
+        <!-- ================= FORMULÁRIO ================= -->
+        <form action="#" method="post" class="login-form">
+
+            <div class="input-group">
+                <label for="usuario">Usuário</label>
+                <input type="text" id="usuario" name="usuario" placeholder="Digite seu usuário" required>
+            </div>
+
+            <div class="input-group">
+                <label for="senha">Senha</label>
+                <input type="password" id="senha" name="senha" placeholder="Digite sua senha" required>
+            </div>
+
+            <div class="options">
+                <label>
+                    <input type="checkbox">
+                    Lembrar de mim
+                </label>
+
+                <a href="#" class="link">Esqueceu a senha?</a>
+            </div>
+
+            <button type="submit" class="btn-login">Entrar</button>
+
+        </form>
+
+        <!-- ================= DIVISOR ================= -->
+        <div class="divider">
+            <span>ou</span>
+        </div>
+
+        <!-- ================= LOGIN SOCIAL ================= -->
+        <div class="social-login">
+
+            <button class="btn-social google">Login com Google</button>
+            <button class="btn-social facebook">Login com Facebook</button>
+            <button class="btn-social instagram">Login com Instagram</button>
+
+        </div>
+
+        <!-- ================= CRIAR CONTA ================= -->
+        <footer class="register">
+            <p>Não tem conta?
+                <a href="#" class="link">Criar conta</a>
+            </p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
